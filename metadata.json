@@ -1,0 +1,6 @@
+{
+  "name": "Explorador de Datos del Banco Mundial",
+  "description": "Visualización de tasas de inflación y desempleo de 2010 a 2024 para países seleccionados utilizando la API del Banco Mundial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
